@@ -1,0 +1,32 @@
+
+깃허브의 사용 과정
+1. Create Repository - git init - local reposiory 생성
+2. 작업
+3. Commit  ( Working Directory -> Local Repository)   버전 하나씩 커짐
+의미 있게 자주
+4. 집에 갈때(다른 사람과 공유) -> Push ( Local Repostory -> Remote Repository(Origin)) -> Github, Free
+5. 집에 가서 작업, 다음날 작업  -> Pull ( Local Repostory <- Remote Repository(Origin))
+6. merge
+7. fetch
+8. 작업
+
+**변수 설정시에 띄어쓰기나 기호 없이 단어 시작을 대문자로 해야함**
+
+ex)num_of_man (x)
+     NumOfMan (0)
+
+나쁜 예시들
+ex) a+b=c  - 알아볼수 없거나 설명이 필요한 변수들
+
+ex) money, days = 0 - 생략된 변수들
+
+
+전체적으로 단순 코드의 줄임이 아닌 별도의 설명없이도 알아보는게 중요
+
+
+
+int money[10];
+
+cin >> money (입력)
+cout >> money (출력)
+
